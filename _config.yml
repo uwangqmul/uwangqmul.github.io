@@ -18,7 +18,7 @@ lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: # leave blank or provide an image name in /assets/img/ (e.g. favicon.png)
 apple_touch_icon: # image name in /assets/img/ (needs a 180x180 PNG)
 
-url: https://<你的GitHub用户名>.github.io # 记得替换成你的真实 GitHub 用户名或独立域名
+url: https://uwangqmul.github.io
 baseurl: # 仓库名为 用户名.github.io 时必须留空
 last_updated: true # set to true if you want to display last updated in the footer
 impressum_path:
